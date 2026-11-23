@@ -20,7 +20,7 @@ Requires Vale 3.21.0 or later.
 
 ```ini
 StylesPath = styles
-Packages = https://github.com/jdkato/microcopy/releases/latest/download/Microcopy.zip
+Packages = Microcopy
 
 [*.{md,html}]
 BasedOnStyles = Microcopy
@@ -33,6 +33,10 @@ View = I18n
 ```console
 $ vale sync
 ```
+
+`Microcopy` is in the [package library](https://vale.sh/explorer), so the
+name is enough. To pin a version, give its release URL instead:
+`https://github.com/jdkato/microcopy/releases/download/<version>/Microcopy.zip`.
 
 ## Rules
 
