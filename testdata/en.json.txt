@@ -1,0 +1,15 @@
+fixtures/en.json:4:25:Microcopy.SentenceCase:Use sentence case for labels: 'Account Settings' should be 'Account settings'.
+fixtures/en.json:7:20:Microcopy.Ellipsis:'Save...' acts at once, so it takes no ellipsis. Keep one for a label that opens another step.
+fixtures/en.json:8:23:Microcopy.ButtonVerb:'Submit' doesn't say what the button does. Name the action, such as 'Delete file' or 'Send invite'.
+fixtures/en.json:9:21:Microcopy.LabelLength:10 words in a label. Keep it to five or fewer, and move the rest to help text.
+fixtures/en.json:10:35:Microcopy.LabelPeriod:A label doesn't end with a period.
+fixtures/en.json:11:23:Microcopy.WantTo:Lead with the action: 'Are you sure you want to delete' should be 'Delete'.
+fixtures/en.json:12:23:Microcopy.Successfully:Drop 'successfully'; the verb already says it worked.
+fixtures/en.json:12:41:Microcopy.Exclamation:Use exclamation marks sparingly; a period is usually enough.
+fixtures/en.json:14:21:Microcopy.Vague:'An error occurred.' doesn't say what to do next. Add the next step: what to check, or what to try.
+fixtures/en.json:15:19:Microcopy.Blame:'You forgot to' blames the reader. Say what's needed instead, such as 'Enter a date after today'.
+fixtures/en.json:16:25:Microcopy.Please:Drop 'please' and start with what to do.
+fixtures/en.json:17:39:Microcopy.Harsh:Use 'canceled' instead of 'aborted'.
+fixtures/en.json:19:15:Microcopy.EmptyState:'No results found' says nothing is here but not what to do. Add the next step.
+fixtures/en.json:20:36:Microcopy.ClickHere:'tap here' says where to click, not what happens. Name the action in the link or button.
+fixtures/en.json:21:17:Microcopy.ClickTo:Start with the action: 'Tap to upgrade' should be 'Upgrade'.

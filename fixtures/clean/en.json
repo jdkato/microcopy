@@ -1,0 +1,23 @@
+{
+  "nav": {
+    "home": "Home",
+    "accountSettings": "Account settings"
+  },
+  "editor": {
+    "saveButton": "Save",
+    "publishButton": "Publish",
+    "exportLabel": "Export project",
+    "deleteTitle": "Delete project",
+    "deleteConfirm": "Delete this project? You can't undo this.",
+    "saved": "Project saved."
+  },
+  "errors.upload": "Couldn't upload the file. Check your connection and try again.",
+  "errors.name": "Add a project name.",
+  "errors.permission": "Ask the owner for access.",
+  "errors.cancelled": "The upload was canceled.",
+  "projects": {
+    "empty": "No projects yet. Create one to get started.",
+    "help": "To invite a teammate, open Members.",
+    "upgrade": "Upgrade your plan."
+  }
+}

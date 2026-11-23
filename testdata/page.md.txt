@@ -1,0 +1,10 @@
+fixtures/page.md:10:1:Microcopy.Please:Drop 'please' and start with what to do.
+fixtures/page.md:14:3:Microcopy.Blame:'You entered an invalid' blames the reader. Say what's needed instead, such as 'Enter a date after today'.
+fixtures/page.md:15:3:Microcopy.Harsh:Use 'Unsupported' instead of 'Illegal'.
+fixtures/page.md:16:3:Microcopy.Vague:'Something went wrong.' doesn't say what to do next. Add the next step: what to check, or what to try.
+fixtures/page.md:17:3:Microcopy.ClickTo:Start with the action: 'Click here to update' should be 'Update'.
+fixtures/page.md:18:26:Microcopy.ClickHere:'click here' says where to click, not what happens. Name the action in the link or button.
+fixtures/page.md:22:1:Microcopy.AreYouSure:'Are you sure?' doesn't say what's at stake. Ask about the action, such as 'Delete 3 files?', and say what can't be undone.
+fixtures/page.md:24:1:Microcopy.WantTo:Lead with the action: 'Do you want to cancel' should be 'Cancel'.
+fixtures/page.md:26:18:Microcopy.Successfully:Drop 'successfully'; the verb already says it worked.
+fixtures/page.md:26:69:Microcopy.Exclamation:Use exclamation marks sparingly; a period is usually enough.

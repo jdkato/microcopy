@@ -1,0 +1,23 @@
+{
+  "nav": {
+    "home": "Home",
+    "accountSettings": "Account Settings"
+  },
+  "editor": {
+    "saveButton": "Save...",
+    "publishButton": "Submit",
+    "exportLabel": "Export all of your project files as a single archive",
+    "deleteTitle": "Delete project.",
+    "deleteConfirm": "Are you sure you want to delete this project?",
+    "saved": "Project successfully saved!"
+  },
+  "errors.upload": "An error occurred.",
+  "errors.name": "You forgot to add a project name.",
+  "errors.permission": "Please ask the owner for access.",
+  "errors.cancelled": "The upload was aborted.",
+  "projects": {
+    "empty": "No results found",
+    "help": "To invite a teammate, tap here.",
+    "upgrade": "Tap to upgrade your plan."
+  }
+}
