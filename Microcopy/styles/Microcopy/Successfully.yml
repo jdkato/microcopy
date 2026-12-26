@@ -10,15 +10,15 @@ action:
     - [capitalize]
 tokens:
   - '\bSuccessfully\s+\w+'
-  - '\bsuccessfully\s+'
-  - '\s+successfully\b(?=[.!?,;:]|$)'
+  # The space before goes, never the one after, so no two words are joined.
+  - '\s+successfully\b(?=\s+\w|[.!?,;:]|\s*\z)'
 
 tests:
   - name: fires
     input: |
       Your file was successfully uploaded. Successfully saved. Sent successfully.
     want: |
-      1:15:Microcopy.Successfully:Drop 'successfully'; the verb already says it worked.
+      1:14:Microcopy.Successfully:Drop 'successfully'; the verb already says it worked.
       1:38:Microcopy.Successfully:Drop 'successfully'; the verb already says it worked.
       1:62:Microcopy.Successfully:Drop 'successfully'; the verb already says it worked.
   - name: clean

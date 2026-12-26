@@ -6,5 +6,5 @@ fixtures/page.md:17:3:Microcopy.ClickTo:Start with the action: 'Click here to up
 fixtures/page.md:18:26:Microcopy.ClickHere:'click here' says where to click, not what happens. Name the action in the link or button.
 fixtures/page.md:22:1:Microcopy.AreYouSure:'Are you sure?' doesn't say what's at stake. Ask about the action, such as 'Delete 3 files?', and say what can't be undone.
 fixtures/page.md:24:1:Microcopy.WantTo:Lead with the action: 'Do you want to cancel' should be 'Cancel'.
-fixtures/page.md:26:18:Microcopy.Successfully:Drop 'successfully'; the verb already says it worked.
+fixtures/page.md:26:17:Microcopy.Successfully:Drop 'successfully'; the verb already says it worked.
 fixtures/page.md:26:69:Microcopy.Exclamation:Use exclamation marks sparingly; a period is usually enough.
